@@ -9,10 +9,18 @@ A [marimo](https://marimo.io) notebook project, managed with [uv](https://docs.a
 
 ## Setup
 
-Clone the repo and install dependencies:
+Create a new repo from this template (click **"Use this template"** on GitHub), then clone and install:
 
 ```bash
-git clone <repo-url>
+git clone <your-new-repo-url>
+cd <your-new-repo-name>
+uv sync
+```
+
+Or clone the template directly:
+
+```bash
+git clone <template-repo-url>
 cd my-marimo-app
 uv sync
 ```
